@@ -1,0 +1,13 @@
+{
+  "name": "medicore-smart-hospital-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local multi-service hospital management demo using Node.js, Python, Java and HTML/CSS/JS.",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check public/app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

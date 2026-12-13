@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1624" />
+  <title>MediCore | Hospital Management</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark"><span>✚</span></div>
+        <div><div class="brand-name">MediCore</div><div class="brand-sub">HOSPITAL MANAGEMENT</div></div>
+        <button class="icon-btn sidebar-close" id="closeSidebar" aria-label="Close menu">×</button>
+      </div>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav-list" id="navList">
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">◫</span><span>Dashboard</span></button>
+        <button class="nav-item" data-page="patients"><span class="nav-icon">♙</span><span>Patients</span><span class="nav-count" id="patientNavCount">07</span></button>
+        <button class="nav-item" data-page="appointments"><span class="nav-icon">▦</span><span>Appointments</span></button>
+        <button class="nav-item" data-page="doctors"><span class="nav-icon">✚</span><span>Doctors</span></button>
+        <button class="nav-item" data-page="pharmacy"><span class="nav-icon">▣</span><span>Pharmacy</span><span class="nav-dot"></span></button>
+        <button class="nav-item" data-page="billing"><span class="nav-icon">▤</span><span>Billing & Invoices</span></button>
+        <button class="nav-item" data-page="reports"><span class="nav-icon">◷</span><span>Reports & Insights</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <div class="help-orbit">✦</div>
+          <div class="help-title">Need a hand?</div>
+          <div class="help-text">Explore the demo workspace and its modules.</div>
+          <button class="help-link" data-page="reports">View insights <span>↗</span></button>
+        </div>
+        <div class="profile-row">
+          <div class="avatar avatar-admin">AD</div>
+          <div class="profile-copy"><strong>Alex Morgan</strong><span>Hospital Administrator</span></div>
+          <span class="profile-menu">•••</span>
+        </div>
+        <div class="sidebar-foot">MEDICORE DEMO · v1.0.0</div>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+          <div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="breadcrumbCurrent">Dashboard</strong></div>
+        </div>
+        <div class="topbar-actions">
+          <div class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Search patients, appointments..." /><kbd>⌘ K</kbd></div>
+          <div class="top-date" id="topDate">Sunday, Dec 13</div>
+          <button class="icon-btn notification-btn" id="notificationBtn" aria-label="Notifications">♧<i></i></button>
+          <div class="top-avatar">AM</div>
+        </div>
+      </header>
+
+      <main class="content" id="mainContent">
+        <div class="loading-state"><div class="loader"></div><span>Preparing your hospital workspace...</span></div>
+      </main>
+      <footer class="app-footer"><span>© 2026 MediCore Health Systems</span><span><i class="live-dot"></i> All demo services operational <b>·</b> Sample data only</span></footer>
+    </div>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head"><div><div class="eyebrow" id="modalEyebrow">WORKSPACE ACTION</div><h2 id="modalTitle">Create new record</h2></div><button class="icon-btn" id="modalClose" aria-label="Close">×</button></div>
+      <div id="modalBody"></div>
+    </section>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

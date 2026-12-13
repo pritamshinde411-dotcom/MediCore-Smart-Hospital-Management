@@ -1,0 +1,6 @@
+node_modules/
+build/java/
+data/store.json
+__pycache__/
+*.pyc
+.DS_Store
